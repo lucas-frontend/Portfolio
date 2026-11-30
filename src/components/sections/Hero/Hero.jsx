@@ -13,7 +13,7 @@ onClick={(e) => {
     e.preventDefault();
     enlaceMenu.click();
   }
-}}>Explorar proyectos <ArrowIcon size={18}/></a><a href="/CV_Lucas_Benitez.pdf" download className="button button-ghost">Descargar CV <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 17h14"/></svg></a></div>
+}}>Explorar proyectos <ArrowIcon size={18}/></a><a href="/CV_Lucas_Benitez_2026.pdf" download className="button button-ghost">Descargar CV <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 17h14"/></svg></a></div>
       
     </div>
     <div className="hero-visual">
